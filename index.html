@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tour Vámonos a Puebla - 4 días y 3 noches por solo $5,900 MXN. Incluye transporte, hospedaje con desayunos. Descubre Puebla, Cholula, Atlixco y más.">
+    <title>Tour Vámonos a Puebla | 4 Días / 3 Noches</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- WhatsApp Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --color-primary: #3E2723;
+            --color-gold: #C5A572;
+            --color-gold-light: #D4B896;
+            --color-dark-blue: #1A237E;
+            --color-warm-beige: #F5F1E8;
+            --color-white: #FFFFFF;
+            --color-accent: #D4A574;
+            --font-display: 'Playfair Display', serif;
+            --font-elegant: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-sans);
+            color: var(--color-primary);
+            background-color: var(--color-warm-beige);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #1A1A2E 0%, #3E2723 100%);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://placehold.co/1920x1080/1a1a2e/c5a572?text=Catedral+de+Puebla+Nocturna');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.6;
+            z-index: 1;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(30, 30, 46, 0.8) 100%);
+            z-index: 2;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: var(--color-white);
+            padding: 2rem;
+            max-width: 900px;
+            animation: fadeInUp 1.2s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-subtitle {
+            font-family: var(--font-elegant);
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--color-gold-light);
+            margin-bottom: 1rem;
+            font-weight: 300;
+            animation: fadeInUp 1.4s ease-out;
+        }
+        
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 8vw, 5.5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            text-shadow: 3px 3px 20px rgba(0, 0, 0, 0.5);
+            letter-spacing: -1px;
+            animation: fadeInUp 1.6s ease-out;
+        }
+        
+        .hero-duration {
+            font-family: var(--font-elegant);
+            font-size: 1.5rem;
+            color: var(--color-gold-light);
+            margin-bottom: 2rem;
+            font-weight: 400;
+            animation: fadeInUp 1.8s ease-out;
+        }
+        
+        .price-container {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
+            padding: 2.5rem 3rem;
+            border-radius: 50%;
+            margin: 2rem 0;
+            box-shadow: 0 15px 50px rgba(197, 165, 114, 0.4);
+            animation: pulse 2s ease-in-out infinite, fadeInUp 2s ease-out;
+            width: 280px;
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .price-container::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border: 2px solid var(--color-gold);
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 15px 50px rgba(197, 165, 114, 0.4);
+            }
+            50% {
+                transform: scale(1.03);
+                box-shadow: 0 20px 60px rgba(197, 165, 114, 0.6);
+            }
+        }
+        
+        .price {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--color-primary);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price-currency {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            opacity: 0.8;
+        }
+        
+        .price-includes {
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            color: var(--color-white);
+            margin-top: 1.5rem;
+            line-height: 1.5;
+            max-width: 500px;
+            animation: fadeInUp 2.2s ease-out;
+        }
+        
+        .price-includes strong {
+            color: var(--color-gold);
+            font-weight: 600;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #D4A574 0%, #C5A572 100%);
+            color: var(--color-primary);
+            padding: 1.2rem 3rem;
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(212, 165, 116, 0.4);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            animation: fadeInUp 2.4s ease-out;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 165, 116, 0.6);
+            background: linear-gradient(135deg, #E5B685 0%, #D4B896 100%);
+        }
+        
+        /* ===== ITINERARY SECTION ===== */
+        .itinerary {
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, var(--color-warm-beige) 0%, #FFFFFF 50%, var(--color-warm-beige) 100%);
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            text-align: center;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+            margin: 1rem auto;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-family: var(--font-elegant);
+            font-size: 1.3rem;
+            color: var(--color-gold);
+            margin-bottom: 4rem;
+            font-weight: 300;
+        }
+        
+        .destinations {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .destination-block {
+            margin-bottom: 5rem;
+            background: var(--color-white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(62, 39, 35, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .destination-block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(62, 39, 35, 0.12);
+        }
+        
+        .destination-header {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #5D4037 100%);
+            color: var(--color-white);
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .destination-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(197, 165, 114, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .destination-title {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 0;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .destination-content {
+            padding: 2.5rem;
+        }
+        
+        .activities-title {
+            font-family: var(--font-sans);
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--color-gold);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .activities-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .activities-list li {
+            padding-left: 2rem;
+            margin-bottom: 0.8rem;
+            position: relative;
+            font-size: 1.05rem;
+            color: #555;
+        }
+        
+        .activities-list li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: var(--color-gold);
+            font-size: 1.2rem;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .gallery-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-image:hover {
+            transform: scale(1.05);
+        }
+        
+        .map-container {
+            margin-top: 2rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+        }
+        
+        /* ===== CONTACT SECTION ===== */
+        .contact {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--color-primary) 0%, #2C1B18 100%);
+            color: var(--color-white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(197, 165, 114, 0.1) 0%, transparent 50%);
+            animation: rotate 30s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .contact-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .contact-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .urgency-text {
+            font-family: var(--font-elegant);
+            font-size: 1.3rem;
+            color: var(--color-gold-light);
+            margin-bottom: 3rem;
+            font-weight: 400;
+        }
+        
+        .whatsapp-info {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 2px solid rgba(197, 165, 114, 0.3);
+        }
+        
+        .whatsapp-label {
+            font-family: var(--font-sans);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: var(--color-gold-light);
+            font-weight: 500;
+        }
+        
+        .whatsapp-number {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .whatsapp-number:hover {
+            color: var(--color-gold);
+        }
+        
+        .whatsapp-icon {
+            font-size: 2.5rem;
+            color: #25D366;
+        }
+        
+        .cta-button-final {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+            color: var(--color-white);
+            padding: 1.5rem 3.5rem;
+            font-family: var(--font-sans);
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-button-final:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+            background: linear-gradient(135deg, #2EE076 0%, #25D366 100%);
+        }
+        
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero {
+                min-height: 500px;
+            }
+            
+            .price-container {
+                width: 220px;
+                height: 220px;
+                padding: 1.5rem 2rem;
+            }
+            
+            .price {
+                font-size: 2.2rem;
+            }
+            
+            .destination-content {
+                padding: 1.5rem;
+            }
+            
+            .image-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .whatsapp-number {
+                font-size: 1.5rem;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            
+            .cta-button-final {
+                padding: 1.2rem 2.5rem;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-content {
+                padding: 1rem;
+            }
+            
+            .price-container {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .price {
+                font-size: 1.8rem;
+            }
+            
+            .price-currency {
+                font-size: 1rem;
+            }
+        }
+        
+        /* ===== SCROLL REVEAL ANIMATION ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-subtitle">Experiencia Inolvidable</div>
+            <h1 class="hero-title">Tour Vámonos a Puebla</h1>
+            <div class="hero-duration">4 días / 3 noches</div>
+            
+            <div class="price-container">
+                <div class="price">$5,900</div>
+                <div class="price-currency">MXN</div>
+            </div>
+            
+            <div class="price-includes">
+                <strong>Incluye:</strong> Transporte + Hospedaje con desayunos<br>
+                Paquete Completo
+            </div>
+            
+            <a href="#contacto" class="cta-button">¡Reserva tu lugar ahora!</a>
+        </div>
+    </section>
+    
+    <!-- ITINERARY SECTION -->
+    <section class="itinerary" id="itinerario">
+        <h2 class="section-title">Lugares Increíbles que Visitaremos</h2>
+        <p class="section-subtitle">Descubre la magia de Puebla y sus alrededores</p>
+        
+        <div class="destinations">
+            
+            <!-- DESTINO 1: PUEBLA CENTRO HISTÓRICO -->
+            <div class="destination-block reveal">
+                <div class="destination-header">
+                    <h3 class="destination-title">Puebla – Centro Histórico</h3>
+                </div>
+                <div class="destination-content">
+                    <h4 class="activities-title">Actividades Incluidas</h4>
+                    <ul class="activities-list">
+                        <li>Recorrido por el Zócalo de Puebla</li>
+                        <li>Visita a la Catedral de Puebla</li>
+                        <li>Tour en Turibús por la ciudad</li>
+                        <li>Entrada al Museo Amparo</li>
+                        <li>Visita al Planetario</li>
+                    </ul>
+                    
+                    <div class="image-gallery">
+                        <img src="img/zocalo_puebla.jpg" alt="zocalo_puebla" class="gallery-image">
+                        <img src="img/catedral_puebla.jpg" alt="Catedral de Puebla" class="gallery-image">
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.4919823456!2d-98.19842!3d19.04333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc0c1c1c1c1c1%3A0x1c1c1c1c1c1c1c1!2sZ%C3%B3calo%20de%20Puebla!5e0!3m2!1ses!2smx!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DESTINO 2: ATLIXCO -->
+            <div class="destination-block reveal">
+                <div class="destination-header">
+                    <h3 class="destination-title">Atlixco</h3>
+                </div>
+                <div class="destination-content">
+                    <h4 class="activities-title">Actividades Incluidas</h4>
+                    <ul class="activities-list">
+                        <li>Recorrido por el centro de Atlixco</li>
+                        <li>Visita a huertos y viveros de flores</li>
+                        <li>Tour en autobús local por la ciudad</li>
+                    </ul>
+                    
+                    <div class="image-gallery">
+                        <img src="img/centro_atlixco.jpg" alt="Centro de Atlixco" class="gallery-image">
+                        <img src="img/vivero_atlixco.jpeg" alt="Viveros de Flores Atlixco" class="gallery-image">
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3774.5!2d-98.43!3d18.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfbe8c8c8c8c8c%3A0x8c8c8c8c8c8c8c8c!2sAtlixco%2C%20Puebla!5e0!3m2!1ses!2smx!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DESTINO 3: CHOLULA -->
+            <div class="destination-block reveal">
+                <div class="destination-header">
+                    <h3 class="destination-title">Cholula</h3>
+                </div>
+                <div class="destination-content">
+                    <h4 class="activities-title">Actividades Incluidas</h4>
+                    <ul class="activities-list">
+                        <li>Exploración de la Gran Pirámide de Cholula</li>
+                        <li>Visita al Santuario de Nuestra Señora de los Remedios</li>
+                    </ul>
+                    
+                    <div class="image-gallery">
+                        <img src="img/piramide_cholula.jpg" alt="Gran Pirámide de Cholula" class="gallery-image">
+                        <img src="img/santuario_ramedios.jpg" alt="Santuario de los Remedios" class="gallery-image">
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.9!2d-98.30!3d19.06!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfbf0f0f0f0f0f%3A0xf0f0f0f0f0f0f0f0!2sPir%C3%A1mide%20de%20Cholula!5e0!3m2!1ses!2smx!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DESTINO 4: AFRICAM SAFARI -->
+            <div class="destination-block reveal">
+                <div class="destination-header">
+                    <h3 class="destination-title">Africam Safari</h3>
+                </div>
+                <div class="destination-content">
+                    <h4 class="activities-title">Actividades Incluidas</h4>
+                    <ul class="activities-list">
+                        <li>Recorrido completo por el parque zoológico</li>
+                        <li>Observación de fauna silvestre en hábitat natural</li>
+                    </ul>
+                    
+                    <div class="image-gallery">
+                        <img src="img/african_safari_anuncio.jpg" alt="Recorrido Africam Safari" class="gallery-image">
+                        <img src="img/african_safari_animales.jpeg" alt="Fauna en Africam Safari" class="gallery-image">
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.2!2d-98.28!3d18.98!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc5c5c5c5c5c5%3A0xc5c5c5c5c5c5c5c5!2sAfricam%20Safari!5e0!3m2!1ses!2smx!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DESTINO 5: VAL'QUIRICO -->
+            <div class="destination-block reveal">
+                <div class="destination-header">
+                    <h3 class="destination-title">Val'Quirico</h3>
+                </div>
+                <div class="destination-content">
+                    <h4 class="activities-title">Actividades Incluidas</h4>
+                    <ul class="activities-list">
+                        <li>Recorrido por el pintoresco fraccionamiento de estilo europeo</li>
+                        <li>Sesión de fotografías en locaciones únicas</li>
+                        <li>Experiencia cultural y gastronómica</li>
+                    </ul>
+                    
+                    <div class="image-gallery">
+                        <img src="img/valquirico" alt="Val'Quirico Pueblo" class="gallery-image">
+                        <img src="img/valquirico_arquitectura.jpeg" alt="Arquitectura Val'Quirico" class="gallery-image">
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.1!2d-98.21!3d19.05!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc6c6c6c6c6c6%3A0xc6c6c6c6c6c6c6c6!2sVal'Quirico!5e0!3m2!1ses!2smx!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contacto">
+        <div class="contact-content">
+            <h2 class="contact-title">¿Listo para la aventura?</h2>
+            <p class="urgency-text">Cupo limitado. Asegura tu lugar hoy mismo con facilidades de pago.</p>
+            
+            <div class="whatsapp-info">
+                <div class="whatsapp-label">Reserva vía WhatsApp:</div>
+                <a href="https://wa.me/5213412068719?text=Hola!%20Me%20interesa%20el%20Tour%20V%C3%A1monos%20a%20Puebla" class="whatsapp-number" target="_blank">
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                    341-206-87-19
+                </a>
+            </div>
+            
+            <a href="https://wa.me/5213412068719?text=Hola!%20Me%20interesa%20el%20Tour%20V%C3%A1monos%20a%20Puebla%20y%20quiero%20reservar%20mi%20lugar" class="cta-button-final" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                Enviar mensaje para reservar
+            </a>
+        </div>
+    </section>
+    
+    <script>
+        // Scroll Reveal Animation
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+        
+        window.addEventListener('scroll', reveal);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Initial reveal check
+        reveal();
+    </script>
+    
+</body>
+</html>
